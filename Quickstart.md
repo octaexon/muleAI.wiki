@@ -1,4 +1,4 @@
-This is very much a work in deveopment and will be updated shortly.
+This is very much a work in development and will be updated.
 
 
 
